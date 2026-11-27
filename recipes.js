@@ -318,13 +318,13 @@ window.KITCHEN_RECIPES = [
   {
     id: "sweet-potato-cheese-quesadillas",
     tags: ["Lunch", "Dinner", "Vegetarian", "Budget"],
-    minutes: 20,
+    minutes: 30,
     effort: 1,
     emoji: "🧀",
     title: "Quick Sweet Potato & Cheese Quesadillas",
     category: "Mains",
     serves: 4,
-    time: "20 min",
+    time: "30 min",
     summary: "Smoky mashed sweet potato and melted Cheddar, toasted in a tortilla. Great for kids.",
     ingredients: [
       { q: 2, u: "", n: "medium sweet potato (about 500g in total)" },
@@ -339,13 +339,13 @@ window.KITCHEN_RECIPES = [
       { text: "Soured cream, salsa or guacamole to serve" }
     ],
     steps: [
-      { t: "Prick {0} all over with a fork. Microwave on high until completely soft, turning them over halfway.", timer: 480, label: "Microwave sweet potato" },
-      { t: "When cool enough to handle, cut them open and scoop the flesh into a bowl. Mash with {1}, {2}, a little salt and pepper, and the chilli flakes if using. Stir through {3} and {4}." },
-      { t: "Spread the mash over one half of each of {6}. Scatter {5} on top, then fold the other half over and press down gently." },
-      { t: "Heat a large dry frying pan over a medium heat. Cook the quesadillas two at a time until golden and crisp underneath.", timer: 180, label: "First side" },
-      { t: "Carefully flip them and cook until the other side is golden and the cheese has melted.", timer: 150, label: "Second side" },
-      { t: "Cut into wedges and serve with soured cream, salsa or guacamole." }
+      { t: "Prick {0} all over with a fork. Microwave on high, turning them over halfway, until a knife slides in easily. Bigger potatoes or a lower-power microwave may need 1–2 minutes more. Use oven gloves, as they get very hot.", timer: 480, label: "Microwave sweet potato" },
+      { t: "When cool enough to handle, cut them open and scoop the flesh into a bowl. Mash with {1}, {2}, some pepper and the chilli flakes if using. Taste before adding salt, as the cheese is already salty. Stir through {3} and {4}." },
+      { t: "Spread the mash thinly over one half of each of {6}. Scatter {5} on top, then fold the other half over and press down firmly so the filling stays in." },
+      { t: "Heat a large dry frying pan over a medium heat. Cook the quesadillas two at a time (straight edges together) if they fit, or one at a time, until golden and crisp underneath.", timer: 180, label: "First side" },
+      { t: "Carefully flip and cook until the other side is golden and the cheese has melted. Keep finished ones warm in a low oven while you cook the rest.", timer: 150, label: "Second side" },
+      { t: "Leave to rest for a minute so the cheese sets a little, then cut into wedges and serve with soured cream, salsa or guacamole.", timer: 60, label: "Rest quesadillas" }
     ],
-    notes: "Leave out the chilli and spring onion for fussy eaters. No microwave? Bake the sweet potatoes at 200°C (180°C fan, gas 6) for about 45 minutes, or use leftover baked ones. Most UK Cheddar is vegetarian, but check the label. Our own quick version using the common microwave-and-mash method, rather than one particular recipe."
+    notes: "Leave out the chilli and spring onion for fussy eaters. No microwave? Bake the sweet potatoes at 200°C (180°C fan, gas 6) for 45–60 minutes, or use leftover baked ones. Not all Cheddar is vegetarian, so look for \"suitable for vegetarians\" on the label. Our own quick version using the common microwave-and-mash method, rather than one particular recipe."
   }
 ];
