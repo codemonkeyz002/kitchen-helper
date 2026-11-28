@@ -347,5 +347,33 @@ window.KITCHEN_RECIPES = [
       { t: "Leave to rest for a minute so the cheese sets a little, then cut into wedges and serve with soured cream, salsa or guacamole.", timer: 60, label: "Rest quesadillas" }
     ],
     notes: "Leave out the chilli and spring onion for fussy eaters. No microwave? Bake the sweet potatoes at 200°C (180°C fan, gas 6) for 45–60 minutes, or use leftover baked ones. Not all Cheddar is vegetarian, so look for \"suitable for vegetarians\" on the label. Our own quick version using the common microwave-and-mash method, rather than one particular recipe."
+  },
+  {
+    id: "mexican-corn-salad",
+    tags: ["Side", "Lunch", "Vegetarian", "Budget"],
+    minutes: 10,
+    effort: 1,
+    emoji: "🌽",
+    title: "Mexican Corn Salad",
+    category: "Salads",
+    serves: 6,
+    time: "10 min",
+    summary: "Sweetcorn, tomato, red onion and coriander in a zingy lime and honey dressing. Based on BBC Good Food.",
+    ingredients: [
+      { q: 680, u: "g", n: "tinned sweetcorn (2 x 340g tins, no added salt), drained" },
+      { q: 1, u: "", n: "red onion, finely chopped" },
+      { q: 2, u: "", n: "large tomato, deseeded and finely diced" },
+      { q: 15, u: "g", n: "fresh coriander, roughly chopped (½ small pack)" },
+      { q: 2, u: "", n: "lime, juiced" },
+      { q: 4, u: "tbsp", n: "extra virgin olive oil" },
+      { q: 2, u: "tsp", n: "clear honey" },
+      { text: "Salt and pepper" }
+    ],
+    steps: [
+      { t: "Put {0}, {1}, {2} and {3} in a large bowl." },
+      { t: "For the dressing, whisk the juice of {4|limes} into {5}, then stir in {6}. Season with salt and pepper." },
+      { t: "Pour the dressing over the salad and toss well so everything is coated. Serve straight away." }
+    ],
+    notes: "Great alongside the sweet potato quesadillas, chilli or a barbecue. For a smoky version, char the drained sweetcorn in a hot dry pan for a few minutes first and let it cool (our suggestion, not in the original). Use maple syrup instead of honey to make it vegan. Original recipe: bbcgoodfood.com/recipes/mexican-corn-salad"
   }
 ];
