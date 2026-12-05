@@ -379,13 +379,13 @@ window.KITCHEN_RECIPES = [
   {
     id: "slow-cooker-lamb-tagine",
     tags: ["Dinner", "Lamb", "Slow cook", "Freezer friendly"],
-    minutes: 390,
+    minutes: 420,
     effort: 1,
     emoji: "🥘",
     title: "Slow Cooker Lamb Tagine",
     category: "Mains",
     serves: 6,
-    time: "6 hr 30 min",
+    time: "7 hr",
     summary: "Tender lamb with apricots, chickpeas and warm spices, left to cook itself. Based on Slow Cooker Club.",
     ingredients: [
       { q: 500, u: "g", n: "lamb neck, cut into 3cm chunks" },
@@ -412,9 +412,9 @@ window.KITCHEN_RECIPES = [
       { t: "Heat {1} in a large frying pan over a medium heat. Brown the lamb well on all sides, in batches if needed, then move it into the slow cooker.", timer: 480, label: "Brown lamb" },
       { t: "In the same pan, fry {2} and {3} for a few minutes until the carrots start to colour, then add them to the slow cooker.", timer: 300, label: "Fry veg" },
       { t: "Add {4}, {5}, {6}, {7}, {8}, {9}, {10}, {11}, {12}, {13}, {14} and {15}. Stir everything together well." },
-      { t: "Put the lid on and cook on low until the lamb is meltingly tender (or 4 hours on high).", timer: 21600, label: "Tagine (low)" },
-      { t: "Take out the cinnamon stick, scatter over the chopped coriander and serve with couscous or rice." }
+      { t: "Put the lid on and cook on low for 6 hours (or 4 hours on high), until the lamb is meltingly tender and cooked through. You'll need a slow cooker of at least 3.5 litres.", timer: 21600, label: "Tagine (low)" },
+      { t: "Check a piece of lamb is tender all the way through; if not, give it a little longer. Take out the cinnamon stick, scatter over the chopped coriander and serve with couscous or rice." }
     ],
-    notes: "Lamb neck works best; shoulder also works but needs a bit longer. The original doesn't say whether to drain the chickpeas, so we drain and rinse them. Nice extras: a spoonful of harissa, preserved lemon or a few dates. Keeps 3 days in the fridge or 3 months frozen; defrost overnight in the fridge and reheat until piping hot. Original recipe: slowcookerclub.com"
+    notes: "Lamb neck works best; shoulder also works but needs a bit longer. The original says dried coriander; we've used ground coriander, which is easier to find. For firmer chickpeas and apricots, stir them in for the last 1\u20132 hours instead. Nice extras: a spoonful of harissa, preserved lemon or a few dates. Cool leftovers quickly; they keep 3 days in the fridge or 3 months frozen. Defrost overnight in the fridge and reheat once, until piping hot. Original recipe: slowcookerclub.com"
   }
 ];
