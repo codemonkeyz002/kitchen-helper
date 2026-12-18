@@ -416,5 +416,35 @@ window.KITCHEN_RECIPES = [
       { t: "Check a piece of lamb is tender all the way through; if not, give it a little longer. Take out the cinnamon stick, scatter over the chopped coriander and serve with couscous or rice." }
     ],
     notes: "Lamb neck works best; shoulder also works but needs a bit longer. The original says dried coriander; we've used ground coriander, which is easier to find. For firmer chickpeas and apricots, stir them in for the last 1\u20132 hours instead. Nice extras: a spoonful of harissa, preserved lemon or a few dates. Cool leftovers quickly; they keep 3 days in the fridge or 3 months frozen. Defrost overnight in the fridge and reheat once, until piping hot. Original recipe: slowcookerclub.com"
+  },
+  {
+    id: "salt-vinegar-hasselback-potatoes",
+    tags: ["Side", "Vegetarian", "Vegan", "Budget", "Weekend"],
+    minutes: 100,
+    effort: 2,
+    emoji: "🥔",
+    title: "Salt & Vinegar Hasselback Potatoes",
+    category: "Sides",
+    serves: 4,
+    time: "1 hr 40 min",
+    summary: "Simmered in salty vinegar water, then roasted until crisp. Like salt and vinegar crisps. Based on Andy Cooks.",
+    ingredients: [
+      { q: 1, u: "kg", n: "floury roasting potatoes (e.g. King Edward or Maris Piper), all a similar size" },
+      { q: 1.2, u: "l", n: "water" },
+      { q: 800, u: "ml", n: "white vinegar" },
+      { q: 50, u: "g", n: "salt, for the cooking water" },
+      { q: 4, u: "tbsp", n: "olive oil" },
+      { text: "Extra salt for roasting, plus flaky sea salt to finish" },
+      { text: "Bunch of chives" }
+    ],
+    steps: [
+      { t: "Lay each potato between two wooden spoon handles (or chopsticks) so the knife stops before it cuts through. Slice down every 2mm or so, leaving the base attached. Do this with all of {0}, keeping the skins on to hold the slices together." },
+      { t: "Put the potatoes in a large pan with {1}, {2} and {3}. Simmer over a medium heat until a skewer slides into the middle with slight resistance. Start checking a little early: overcooked slices fall apart.", timer: 2100, label: "Simmer potatoes" },
+      { t: "While they simmer, heat the oven to 210°C (190°C fan, gas 7)." },
+      { t: "Carefully drain the potatoes and leave them to steam-dry.", timer: 600, label: "Steam-dry" },
+      { t: "Move them to a roasting tray, coat with {4} and season with a little salt. Roast until golden brown and crisp.", timer: 1500, label: "Roast potatoes" },
+      { t: "Finely slice the chives, scatter over and finish with a pinch of flaky sea salt." }
+    ],
+    notes: "Use floury potatoes of a similar size so they cook evenly. White vinegar tastes most like salt and vinegar crisps; malt vinegar gives a chip-shop flavour but isn't gluten free. If spoon handles are too thick, push two skewers or chopsticks through each potato instead and remove them before cooking. Duck fat or beef dripping instead of olive oil makes them richer (but not vegan), and garlic or rosemary can go in the tray. If you scale it, keep the liquid about 60% water to 40% vinegar, with salt at 2.5% of the liquid. Original recipe: andy-cooks.com"
   }
 ];
